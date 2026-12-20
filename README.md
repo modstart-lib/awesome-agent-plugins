@@ -281,6 +281,7 @@ Methodologies, frameworks, and workflows that make agents more effective.
 - [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) - Agent skills for Obsidian; teach your agent to use Obsidian CLI and open formats including Markdown.
 - [notion/skills](https://github.com/makenotion/skills) - Notion skills for managing Notion workspaces and databases.
 - [resend/resend-skills](https://github.com/resend/resend-skills) - Resend skills for sending transactional email.
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## 🎓 Research & Education
 
