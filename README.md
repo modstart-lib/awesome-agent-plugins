@@ -321,6 +321,7 @@ Plugins, extensions, and agents for specific AI coding clients.
 - [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) - The fullstack MCP framework to develop MCP apps for ChatGPT/Claude and MCP servers for AI agents.
 - [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) - AI gateway, registry, and proxy in front of any MCP, A2A, or REST/gRPC API.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - The context API to search, scrape, and interact with the web at scale.
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - Five clinical agent skills and client configs for a read-only medical MCP server covering 60 calculators, 52 quizzes, and Vietnam facilities.
 - [composiohq/composio](https://github.com/ComposioHQ/composio) - Connect AI agents to 1000+ external apps with managed authentication.
 - [superpowers](https://github.com/obra/superpowers) - Includes MCP servers for browsing, memory, and more as part of its skills framework.
 - [rohitg00/awesome-devops-mcp-servers](https://github.com/rohitg00/awesome-devops-mcp-servers) - Curated MCP servers for DevOps tools.

@@ -318,6 +318,7 @@ v1.0.0 规范定义了两种可移植组件类型：**Agent Skills** 与 **MCP �
 - [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) - 全栈 MCP 框架：为 ChatGPT/Claude 开发 MCP 应用，为 AI Agent 开发 MCP 服务器。
 - [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) - 位于任意 MCP、A2A 或 REST/gRPC API 之前的 AI 网关、注册表与代理。
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - 大规模搜索、抓取与交互网页的上下文 API。
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - 提供五个临床 Agent 技能与 MCP 客户端配置，连接只读医疗端点，覆盖 60 个计算器、52 项健康测评及越南医疗机构目录。
 - [composiohq/composio](https://github.com/ComposioHQ/composio) - 通过托管认证将 AI Agent 连接到 1000+ 外部应用。
 - [superpowers](https://github.com/obra/superpowers) - 作为技能框架的一部分，附带浏览器、记忆等 MCP 服务器。
 - [rohitg00/awesome-devops-mcp-servers](https://github.com/rohitg00/awesome-devops-mcp-servers) - 面向 DevOps 的 MCP 服务器精选。
