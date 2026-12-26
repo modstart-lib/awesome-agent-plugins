@@ -152,6 +152,7 @@ First-party skills published by the teams that build the tools.
 - [clickhouse/clickhouse-best-practices](https://officialskills.sh/clickhouse/skills/clickhouse-best-practices) - Best practices for ClickHouse, architecture advisor, and local/cloud deployment.
 - [sanity-io/sanity-best-practices](https://officialskills.sh/sanity-io/skills/sanity-best-practices) - Sanity Studio, GROQ, content modeling, and SEO/AEO best practices.
 - [firecrawl](https://officialskills.sh/firecrawl/skills/firecrawl-build) - Firecrawl team skills for web search, scraping, extraction, and browser interaction.
+- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) - Official Leadsets GTM skills for building B2B prospect lists, enriching and verifying contacts, and researching accounts.
 - [mongodb/agent-skills](https://github.com/mongodb/agent-skills) - Official MongoDB skills for working with MongoDB databases and drivers.
 - [redis/agent-skills](https://github.com/redis/agent-skills) - Official Redis skills for working with Redis data structures and clients.
 

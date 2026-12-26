@@ -150,6 +150,7 @@ v1.0.0 规范定义了两种可移植组件类型：**Agent Skills** 与 **MCP �
 - [clickhouse/clickhouse-best-practices](https://officialskills.sh/clickhouse/skills/clickhouse-best-practices) - ClickHouse 最佳实践、架构顾问与本地/云端部署。
 - [sanity-io/sanity-best-practices](https://officialskills.sh/sanity-io/skills/sanity-best-practices) - Sanity Studio、GROQ、内容建模与 SEO/AEO 最佳实践。
 - [firecrawl](https://officialskills.sh/firecrawl/skills/firecrawl-build) - Firecrawl 团队技能：网页搜索、抓取、抽取与浏览器交互。
+- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) - Leadsets 官方 GTM 技能：构建 B2B 潜在客户名单、丰富并验证联系人信息以及研究目标客户。
 - [mongodb/agent-skills](https://github.com/mongodb/agent-skills) - MongoDB 官方技能。
 - [redis/agent-skills](https://github.com/redis/agent-skills) - Redis 官方技能。
 - [NVIDIA/skills](https://github.com/NVIDIA/skills) - NVIDIA 官方技能（AI/GPU 开发）。
